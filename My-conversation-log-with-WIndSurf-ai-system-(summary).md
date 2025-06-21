@@ -30,7 +30,7 @@
 **ASSISTANT:**
 - Updated SkiaPanel_PaintSurface to always draw both a red rectangle and a green rectangle (below it) as part of the sample scenario, before any Avalonia UI rendering.
 
-**USER:** thank you. please generate out conversation as dislog.md
+**USER:** thank you. please generate out conversation as dialog.md
 
 **ASSISTANT:**
 - Generated this conversation log as md file, summarizing all major steps and code changes for your Avalonia UWP backend development.
